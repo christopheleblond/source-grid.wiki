@@ -2,7 +2,8 @@ Welcome to the source-grid wiki!
 
 ## For What ?
 
-SourceGrid listen git repository changes, parse source file and persist systax tree to database (nosql)
+For fun. 
+SourceGrid listen git repository changes, parse source file and persist systax tree to nosql database.
 
 ## Architecture
 
@@ -17,11 +18,4 @@ SourceGrid listen git repository changes, parse source file and persist systax t
 - Neo4j/Elasticsearch : Data store
 
 ### Events
-
-<Github repository>
-  // Push event
- [...Commit] ----- WebHook ----> [ Sourcegrid-Listener ] ==> SourceFile.java          ----> [ Sourcegrid-Stream ] == (Syntax tokens) ==> <Apache Kafaka>
-                                                         ==> SecondSourceFile.java
-                                                         ==> ...
-                                                         ==> OtherSourceFile.java
 
